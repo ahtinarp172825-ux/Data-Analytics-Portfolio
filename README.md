@@ -3,9 +3,8 @@
 ## Hi, I'm Pranitha! 👋
 **Power BI Developer | Data Enthusiast**
 
-> 🚀 **Current Status:** Building my portfolio! I am currently developing end-to-end data stories focused on operational insights.
-
----
+ 🚀 **Current Status:** Building my portfolio! I am currently developing end-to-end data stories focused on operational insights.
+ 
 
 ## 📈 Current Project: Retail Store Sales Analysis (Work in Progress)
 
